@@ -302,6 +302,8 @@ The following tools can be used to visualize genomic data or for constructing cu
 - **[rCircos](https://bitbucket.org/henryhzhang/rcircos/src/master/)** - R package for circular plots. [ [paper-2013](https://pubmed.ncbi.nlm.nih.gov/23937229) | [web](http://watson.nci.nih.gov/cran_mirror/web/packages/RCircos/index.html) ]
 - **[fujiplot](https://github.com/mkanai/fujiplot)** - A circos representation of multiple GWAS results. [ [paper-2018](https://www.nature.com/articles/s41588-018-0047-6) ]
 
+- **[Xook](https://github.com)** - Free, offline-first browser workbench with 56 wet-lab calculators, `.ab1` chromatogram viewer, and publication SVG plotters (UpSet, Volcano, Heatmap, PCA). [ [web](https://xook.uk) ]
+
 ## Database Access
 
 - [Entrez Direct: E-utilities on the UNIX command line](http://www.ncbi.nlm.nih.gov/books/NBK179288/) - UNIX command line tools to access NCBI's databases programmatically. Instructions to install and examples are found in the link.
